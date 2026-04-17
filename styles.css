@@ -27,5 +27,212 @@
 
 body {
 	font-family: "League Spartan", sans-serif;
+	font-size: 1.5rem;
+	min-height: 100vh;
 	background-color: var(--white);
+	background-image: url("./images/bg-pattern-top-desktop.svg"), url("./images/bg-pattern-bottom-desktop.svg");
+	background-repeat: no-repeat, no-repeat;
+	background-position:
+		top left,
+		bottom right;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 4rem 2rem;
+}
+
+.container {
+	max-width: 111rem;
+	width: 100%;
+}
+
+/* Top Content */
+.top-content {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 3rem;
+	align-items: center;
+	margin-bottom: 7rem;
+}
+
+.hero {
+	max-width: 45rem;
+}
+
+.hero h1 {
+	color: var(--very-dark-magenta);
+	font-size: 6rem;
+	line-height: 0.9;
+	letter-spacing: -2px;
+	margin-bottom: 2.5rem;
+}
+
+.hero p {
+	color: var(--dark-grayish-magenta);
+	font-weight: 500;
+	line-height: 1.3;
+	font-size: 1.9rem;
+}
+
+/* Ratings */
+.ratings-container {
+	display: flex;
+	flex-direction: column;
+	gap: 1.6rem;
+}
+
+.rating-card {
+	background-color: var(--light-grayish-magenta);
+	border-radius: 8px;
+	padding: 2rem 3rem;
+	display: flex;
+	align-items: center;
+	gap: 3rem;
+	width: 44.5rem;
+}
+
+.rating-card .stars {
+	display: flex;
+	gap: 0.8rem;
+}
+
+.rating-card p {
+	color: var(--very-dark-magenta);
+	font-weight: 700;
+	font-size: 1.7rem;
+}
+
+/* Staggered Ratings */
+#rating-1 {
+	align-self: flex-start;
+}
+#rating-2 {
+	align-self: center;
+}
+#rating-3 {
+	align-self: flex-end;
+}
+
+/* Testimonials */
+.testimonials-container {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 3rem;
+	margin-top: 2rem;
+}
+
+.testimonial-card {
+	background-color: var(--very-dark-magenta);
+	color: var(--white);
+	border-radius: 8px;
+	padding: 4rem;
+	height: max-content;
+}
+
+.user-info {
+	display: flex;
+	align-items: center;
+	gap: 2.3rem;
+	margin-bottom: 2.5rem;
+}
+
+.user-info img {
+	width: 4rem;
+	border-radius: 50%;
+}
+
+.user-details h2 {
+	font-size: 1.7rem;
+	font-weight: 700;
+}
+
+.user-details .status {
+	color: var(--soft-pink);
+	font-size: 1.7rem;
+	font-weight: 400;
+	margin-top: 0.4rem;
+}
+
+.quote p {
+	font-size: 1.5rem;
+	line-height: 1.3;
+	font-weight: 500;
+}
+
+/* Staggered Testimonials */
+#testimonial-2 {
+	transform: translateY(1.6rem);
+}
+#testimonial-3 {
+	transform: translateY(3.2rem);
+}
+
+/* Attribution */
+.attribution {
+	margin-top: 6rem;
+	font-size: 1.1rem;
+	text-align: center;
+	width: 100%;
+}
+
+.attribution a {
+	color: var(--very-dark-magenta);
+	text-decoration: none;
+	font-weight: 700;
+}
+
+.attribution a:hover {
+	text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 64em) {
+	body {
+		background-image: url("./images/bg-pattern-top-mobile.svg"), url("./images/bg-pattern-bottom-mobile.svg");
+		padding: 8rem 2.4rem;
+	}
+
+	.top-content {
+		grid-template-columns: 1fr;
+		text-align: center;
+		margin-bottom: 5rem;
+	}
+
+	.hero {
+		max-width: 100%;
+	}
+
+	.hero h1 {
+		font-size: 4rem;
+		line-height: 0.8;
+	}
+
+	.ratings-container {
+		align-items: center;
+	}
+
+	.rating-card {
+		width: 100%;
+		flex-direction: column;
+		gap: 1.5rem;
+		padding: 1.6rem;
+		text-align: center;
+	}
+
+	#rating-1,
+	#rating-2,
+	#rating-3 {
+		align-self: auto;
+	}
+
+	.testimonials-container {
+		grid-template-columns: 1fr;
+		gap: 1.6rem;
+	}
+
+	#testimonial-2,
+	#testimonial-3 {
+		transform: none;
+	}
 }
